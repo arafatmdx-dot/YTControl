@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🍚 ভাত খাও"
+            android:textColor="#1B5E20"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="খাওয়ার সময় মোবাইল কন্ট্রোল"
+            android:textColor="#555555"
+            android:textSize="15sp" />
+
+        <!-- বর্তমান অবস্থা -->
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#E8F5E9"
+            android:padding="14dp"
+            android:text="বন্ধ আছে"
+            android:textColor="#1B5E20"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="কত মিনিট চালাতে দেবেন?"
+            android:textColor="#222222"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/edtMinutes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="যেমন: ২০"
+            android:inputType="number"
+            android:maxLength="3"
+            android:textSize="20sp" />
+
+        <Switch
+            android:id="@+id/swLock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="সময় শেষে স্ক্রিন কালো হবে + মোবাইল লক হবে"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="বন্ধ রাখলে: শুধু &quot;ভাত খাও&quot; নোটিফিকেশন আসবে, স্ক্রিন কালো বা লক হবে না।"
+            android:textColor="#777777"
+            android:textSize="13sp" />
+
+        <Switch
+            android:id="@+id/swYoutube"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="শুধু YouTube দেখার সময় গুনবে"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="বন্ধ রাখলে: মোবাইলে যা-ই চালাক, পুরো সময় গোনা হবে।"
+            android:textColor="#777777"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#2E7D32"
+            android:text="▶ শুরু করুন"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/btnStop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#C62828"
+            android:text="■ বন্ধ করুন"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="অনুমতি (একবারই দিতে হবে)"
+            android:textColor="#222222"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnPermOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="start|center_vertical"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btnPermAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="start|center_vertical"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btnPermUsage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="start|center_vertical"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btnPermNotif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="start|center_vertical"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btnPermBattery"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="start|center_vertical"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btnChangePin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="🔑 PIN পরিবর্তন করুন"
+            android:textAllCaps="false" />
+    </LinearLayout>
+</ScrollView>
